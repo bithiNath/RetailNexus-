@@ -10,7 +10,7 @@
  
 ## 📌 Project Overview
  
-**RetailNexus** is an end-to-end data analytics project built on a retail sales dataset from Bangladesh. The project simulates a real-world business intelligence pipeline — starting from raw data cleaning in Python, structured storage in PostgreSQL, and finally an interactive multi-page dashboard in Power BI.
+**RetailNexus** is an end-to-end data analytics project built on a retail sales dataset. The project simulates a real-world business intelligence pipeline — starting from raw data cleaning in Python, structured storage in PostgreSQL, and finally an interactive multi-page dashboard in Power BI.
  
 The goal is to give business stakeholders a single unified hub to monitor **sales performance**, **customer behavior**, **product trends**, and **financial health** — all in one place, with interactive filters.
  
